@@ -1,0 +1,16 @@
+/home/ens/Projects/Advent_of_Code/2026/dec_6/bin/Debug/net10.0/input.txt
+/home/ens/Projects/Advent_of_Code/2026/dec_6/bin/Debug/net10.0/Puzzle
+/home/ens/Projects/Advent_of_Code/2026/dec_6/bin/Debug/net10.0/Puzzle.deps.json
+/home/ens/Projects/Advent_of_Code/2026/dec_6/bin/Debug/net10.0/Puzzle.runtimeconfig.json
+/home/ens/Projects/Advent_of_Code/2026/dec_6/bin/Debug/net10.0/Puzzle.dll
+/home/ens/Projects/Advent_of_Code/2026/dec_6/bin/Debug/net10.0/Puzzle.pdb
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.GeneratedMSBuildEditorConfig.editorconfig
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.AssemblyInfoInputs.cache
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.AssemblyInfo.cs
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.csproj.CoreCompileInputs.cache
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.sourcelink.json
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.dll
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/refint/Puzzle.dll
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.pdb
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/Puzzle.genruntimeconfig.cache
+/home/ens/Projects/Advent_of_Code/2026/dec_6/obj/Debug/net10.0/ref/Puzzle.dll
