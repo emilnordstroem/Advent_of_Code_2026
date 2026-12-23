@@ -8,8 +8,13 @@ public class Puzzle
     public static void Main(string[] args)
     {
         List<Light> lights = CreateLights(ReadFile());
-        Light? solution = CenterLight(lights);
-        Console.WriteLine(solution?.Id);
+        
+        // Part 1
+        // Light? solution = CenterLight(lights);
+        // Console.WriteLine(solution?.Id);
+
+        //Part 2
+        
     }
 
     private static List<string> ReadFile()
